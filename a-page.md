@@ -1,1 +1,1 @@
-[[my internal link][internal-myCV]]
+[my internal link](https://www.getapp.com/project-management-planning-software/a/jira/compare/github/)
